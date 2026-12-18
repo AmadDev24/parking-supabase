@@ -1,0 +1,36 @@
+{
+  "rules": {
+    "lot": {
+      ".read": true,
+      ".write": true
+    },
+    "gate_events": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["timestamp"]
+    },
+    "corrections": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["ts"]
+    },
+    "calendar": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["start"]
+    },
+    "users": {
+      ".read": true,
+      ".write": true
+    },
+    "notifications": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["createdAt"]
+    },
+    "ai_forecast": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
