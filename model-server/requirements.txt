@@ -1,0 +1,9 @@
+# scikit-learn must match the version that wrote models/*.joblib.
+# If you change it, rerun `python train.py` to rebuild the models.
+scikit-learn==1.10.0
+numpy==2.5.3
+pandas==3.0.5
+joblib==1.6.0
+fastapi==0.168.3
+uvicorn[standard]==0.54.0
+httpx==0.29.0
